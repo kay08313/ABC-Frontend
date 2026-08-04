@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 
-const API_URL = 'http://localhost:3000'
+// Change this accordingly
+const API_URL = 'project-3-abc-backend-production.up.railway.app'
 
 function App() {
   // Post state
