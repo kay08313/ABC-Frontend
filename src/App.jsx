@@ -52,6 +52,7 @@ function App() {
       .catch((err) => console.error(err))
   }
 
+
   // POST request
   function login() {
     fetch(`${API_URL}/login`, {
